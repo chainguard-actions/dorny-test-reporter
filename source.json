@@ -1,6 +1,16 @@
 {
   "owner": "dorny",
   "repo": "test-reporter",
-  "version": "",
-  "url": "https://github.com/dorny/test-reporter"
+  "version": "v3.3.3",
+  "commit_sha": "14de1c42f731ff496d1e7aab59552145f4d84f13",
+  "url": "https://github.com/dorny/test-reporter",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/dorny/test-reporter/v3.3.3/sha256-92e53716c4064d2f627fd72b48f34e0e3aa0cdec6de84662aaff1786494c1211.tar.gz",
+    "sha256": "92e53716c4064d2f627fd72b48f34e0e3aa0cdec6de84662aaff1786494c1211",
+    "size_bytes": 751038
+  }
 }
